@@ -17,7 +17,7 @@ int main(void)
 }
 int string_compare(char *u, char *v)
 {
-    //Not using tolower() from ctype.h to build raw muscle coding memore
+    //Not using tolower() from ctype.h to build raw muscle coding memory
     int i = 0;
     while ((*(u + i)) != '\0' && (*(v + i)) != '\0')
     {
@@ -49,7 +49,7 @@ int string_compare(char *u, char *v)
         i++;
     }
     // This condition because one string might have gone over by hitting '\0' before another string
-    if ((*(u + i)) == (*(v + i)))
+    if ((*(u + i)) ==  '\0' && (*(v + i))=='\0')
     {
         return 0;
     }
