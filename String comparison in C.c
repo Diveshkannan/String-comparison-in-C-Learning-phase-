@@ -37,6 +37,22 @@ int string_compare(char *u, char *v)
                 return 1;
             }
         }
+        //if both are in same case
+         else if ((97 <= (*(u + i)) && 122 >= (*(u + i))) && (97 <= (*(v + i)) && 122>= (*(v + i))))
+        {
+            if (((*(u + i)) - 'a') != (*(v + i)) - 'a')
+            {
+                return 1;
+            }
+        }
+         else if ((65 <= (*(u + i)) && 90 >= (*(u + i))) && (65 <= (*(v + i)) && 90 >= (*(v + i))))
+        {
+            if (((*(u + i)) - 'A') != (*(v + i)) - 'A')
+            {
+                return 1;
+            }
+        }
+        
         // For special characters,numbers
         else
         {
